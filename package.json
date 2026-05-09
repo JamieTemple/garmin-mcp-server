@@ -1,0 +1,51 @@
+{
+  "name": "garmin-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Garmin metrics and run summaries",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JamieTemple/garmin-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JamieTemple/garmin-mcp-server/issues"
+  },
+  "homepage": "https://github.com/JamieTemple/garmin-mcp-server#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "garmin",
+    "garmin-connect",
+    "coaching",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run --exclude 'dist/**'",
+    "test:watch": "vitest --exclude 'dist/**'"
+  },
+  "type": "module",
+  "overrides": {
+    "fast-uri": "^3.1.2",
+    "hono": "^4.12.18",
+    "ip-address": "^10.2.0",
+    "express-rate-limit": "^8.5.1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "fast-xml-parser": "^5.7.3",
+    "garmin-connect": "^1.6.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  }
+}
